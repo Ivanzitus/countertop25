@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:57:42Z",
+  "generated_at": "2026-12-31T20:25:07Z",
   "pipeline_mode": "deterministic",
   "total_products": 12,
   "ranking": [
@@ -55,7 +55,7 @@
       "newsletter_blurb": "**Zulay Kitchen Original Milk Frother** (Under $15 Tier) — Coffeehouse Microfoam in Fifteen Seconds Flat. A slim battery-powered whisk that turns warm or cold milk into velvety foam directly inside your mug, then tucks into a utensil drawer. *Keep in mind:* Runs on replaceable AA batteries rather than a rechargeable USB-C cell.",
       "generator_mode": "deterministic",
       "demand_score": 93,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 1
     },
     "etekcity-food-scale": {
@@ -95,7 +95,7 @@
       "newsletter_blurb": "**Etekcity Digital Kitchen Food Scale** (Under $15 Tier) — One Flat Stainless Platform That Replaces Half Your Measuring Cups. A slim digital scale measuring in grams, ounces, pounds, and milliliters with a responsive tare button for one-bowl prep and coffee ratios. *Keep in mind:* Extra-wide dinner plates can overhang and partially shade the LCD readout.",
       "generator_mode": "deterministic",
       "demand_score": 85,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 9
     },
     "thermopro-tp03-thermometer": {
@@ -135,7 +135,7 @@
       "newsletter_blurb": "**ThermoPro TP03 Instant-Read Meat Thermometer** (Under $25 Tier) — End Dry Chicken and Steak Guesswork in Under Five Seconds. A fold-out stainless probe with a bright backlit display and magnetic back that delivers reliable internal temperature readings straight from the fridge door. *Keep in mind:* Hand-wash the probe only; avoid leaving the body submerged in sink water.",
       "generator_mode": "deterministic",
       "demand_score": 88,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 5
     },
     "snap-n-strain-colander": {
@@ -175,7 +175,7 @@
       "newsletter_blurb": "**Kitchen Gizmo Snap 'N Strain Clip-On Silicone Strainer** (Under $15 Tier) — Clip It to the Rim and Reclaim an Entire Cabinet Shelf. A heat-resistant silicone crescent strainer that snaps onto round pots, pans, and bowls so you can drain pasta or ground beef safely with both hands. *Keep in mind:* Not suited for rinsing fine grains like quinoa or delicate berries.",
       "generator_mode": "deterministic",
       "demand_score": 88,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 4
     },
     "fullstar-vegetable-chopper": {
@@ -215,7 +215,7 @@
       "newsletter_blurb": "**Fullstar 4-in-1 Vegetable Chopper** (Under $25 Tier) — Uniform Dice for Salsa, Stir-Fry, and Meal Prep in One Press. A catch-tray food chopper with interchangeable stainless grids that turns onions, peppers, cucumbers, and carrots into neat cubes in seconds. *Keep in mind:* Needs a solid counter press and quartered hard veggies like sweet potatoes.",
       "generator_mode": "deterministic",
       "demand_score": 89,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 2
     },
     "oxo-swivel-peeler": {
@@ -255,7 +255,7 @@
       "newsletter_blurb": "**OXO Good Grips Swivel Vegetable Peeler** (Under $15 Tier) — The Boring Drawer Essential That Quietly Upgrades Every Meal. An ergonomic, cushioned-grip peeler with a sharp Japanese stainless swivel blade that glides smoothly over potatoes, carrots, apples, and butternut squash. *Keep in mind:* Straight-bar peelers are slightly faster than Y-peelers only if you prefer that wrist motion.",
       "generator_mode": "deterministic",
       "demand_score": 80,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 12
     },
     "hario-v60-dripper": {
@@ -295,7 +295,7 @@
       "newsletter_blurb": "**Hario V60 Plastic Coffee Dripper (Size 02)** (Under $15 Tier) — Why Baristas Often Prefer the Lightweight Plastic V60. A featherlight, virtually unbreakable cone dripper with spiral ribs that keeps brew temperature steady for crisp, aromatic single-cup or two-cup pour-overs. *Keep in mind:* Requires conical paper filters sold separately for regular use.",
       "generator_mode": "deterministic",
       "demand_score": 89,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 3
     },
     "dash-mini-waffle-maker": {
@@ -335,7 +335,7 @@
       "newsletter_blurb": "**Dash Mini Waffle Maker (4-Inch)** (Under $15 Tier) — Pocket-Sized Brunch Magic for Waffles, Hash Browns, and Chaffles. A fast-heating four-inch dual nonstick iron that whips up single-serving waffles, crispy potato hash browns, and low-carb chaffles in minutes. *Keep in mind:* Makes one personal waffle at a time, so batching for a crowd takes patience.",
       "generator_mode": "deterministic",
       "demand_score": 85,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 8
     },
     "microplane-classic-zester": {
@@ -375,7 +375,7 @@
       "newsletter_blurb": "**Microplane Classic Zester & Grater** (Under $25 Tier) — Instant Restaurant-Level Flavor From Citrus, Garlic, and Hard Cheese. A photo-etched surgical-grade stainless blade that shaves feathery clouds of Parmesan, aromatic lemon zest, fresh ginger, nutmeg, and dark chocolate. *Keep in mind:* Too fine for thick shredded cheddar used in nachos or mac and cheese.",
       "generator_mode": "deterministic",
       "demand_score": 87,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 7
     },
     "bodum-brazil-french-press": {
@@ -415,7 +415,7 @@
       "newsletter_blurb": "**Bodum Brazil 8-Cup French Press (34 oz)** (Under $25 Tier) — Rich Full-Bodied Coffee for Two (or One Big Morning) With Zero Filters. A classic borosilicate glass carafe and stainless mesh plunger that extracts rich natural coffee oils for bold hot brews, loose-leaf tea, or overnight cold brew. *Keep in mind:* Leaves slight fine sediment at the bottom of the cup if grounds are too fine.",
       "generator_mode": "deterministic",
       "demand_score": 83,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 10
     },
     "dash-rapid-egg-cooker": {
@@ -455,7 +455,7 @@
       "newsletter_blurb": "**Dash Rapid Egg Cooker (6-Egg Capacity)** (Under $25 Tier) — Easy-Peel Soft, Medium, or Hard Eggs Without Watching a Pot. A palm-sized countertop steamer that nails up to six soft, medium, or hard-boiled eggs—plus poached eggs or mini omelets—with automatic shutoff chime. *Keep in mind:* Built-in alert buzzer is noticeably cheerful and loud in quiet early mornings.",
       "generator_mode": "deterministic",
       "demand_score": 87,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 6
     },
     "lodge-silicone-handle-holder": {
@@ -495,7 +495,7 @@
       "newsletter_blurb": "**Lodge Silicone Hot Handle Holder** (Under $15 Tier) — The Tiny Silicone Sleeve Every Cast-Iron Skillet Needs. A snug, heat-resistant silicone grip that slides straight over traditional cast-iron skillet handles so moving heavy pans feels steady and safe. *Keep in mind:* Designed strictly for stovetop shifting—remove it before placing the skillet inside a hot oven.",
       "generator_mode": "deterministic",
       "demand_score": 83,
-      "generated_at": "2026-12-31T00:57:42Z",
+      "generated_at": "2026-12-31T20:25:07Z",
       "priority_rank": 11
     }
   }
