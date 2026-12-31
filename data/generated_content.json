@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-31T00:57:42Z",
+  "pipeline_mode": "deterministic",
+  "total_products": 12,
+  "ranking": [
+    "zulay-milk-frother",
+    "fullstar-vegetable-chopper",
+    "hario-v60-dripper",
+    "snap-n-strain-colander",
+    "thermopro-tp03-thermometer",
+    "dash-rapid-egg-cooker",
+    "microplane-classic-zester",
+    "dash-mini-waffle-maker",
+    "etekcity-food-scale",
+    "bodum-brazil-french-press",
+    "lodge-silicone-handle-holder",
+    "oxo-swivel-peeler"
+  ],
+  "items": {
+    "zulay-milk-frother": {
+      "seo_meta_description": "Zulay Kitchen Original Milk Frother (Under $15 Tier): Honest breakdown of who should buy it, how it fixes flat home coffee and lumpy matcha or protein powder...",
+      "editorial_angle": "Built to solve one stubborn habit: Flat home coffee and lumpy matcha or protein powders without buying a bulky countertop steamer. Best matched for Daily latte drinkers, iced-coffee fans, and matcha lovers who want to skip the daily coffeehouse run.",
+      "pinterest_pin": {
+        "title": "Zulay Kitchen Original Milk Frother — Coffeehouse Microfoam in Fifteen Seconds Flat",
+        "description": "Tired of flat home coffee and lumpy matcha or protein powders without buying a bulky countertop steamer? A slim battery-powered whisk that turns warm or cold milk into velvety foam directly inside your mug, then tucks into a utensil drawer. Highlights: Whips silky foam in roughly 15 to 20 seconds across dairy and oat milk. Honest catch: Runs on replaceable AA batteries rather than a rechargeable USB-C cell. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Cafe Foam in 15 Seconds",
+        "board": "Coffee Bar Upgrades Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#CoffeeHacks",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting flat home coffee and lumpy matcha or protein powders without buying a bulky countertop steamer — this under $15 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Zulay Kitchen tool.",
+          "3-10s: Close-up demo in action — highlight: Whips silky foam in roughly 15 to 20 seconds across dairy and oat milk.",
+          "10-15s: Show storage/cleanup payoff — Zero counter footprint—fits inside any standard utensil drawer. Keep it honest: Runs on replaceable AA batteries rather than a rechargeable USB-C cell.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "Coffeehouse Microfoam in Fifteen Seconds Flat. We ranked the Zulay Kitchen Original Milk Frother for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#CoffeeHacks",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Zulay Kitchen Original Milk Frother** (Under $15 Tier) — Coffeehouse Microfoam in Fifteen Seconds Flat. A slim battery-powered whisk that turns warm or cold milk into velvety foam directly inside your mug, then tucks into a utensil drawer. *Keep in mind:* Runs on replaceable AA batteries rather than a rechargeable USB-C cell.",
+      "generator_mode": "deterministic",
+      "demand_score": 93,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 1
+    },
+    "etekcity-food-scale": {
+      "seo_meta_description": "Etekcity Digital Kitchen Food Scale (Under $15 Tier): Honest breakdown of who should buy it, how it fixes guessing portion sizes, inconsistent baking results...",
+      "editorial_angle": "Built to solve one stubborn habit: Guessing portion sizes, inconsistent baking results, and messy stacks of measuring cups. Best matched for Meal preppers, home bakers, macro trackers, and pour-over coffee nerds dialing in bean-to-water ratios.",
+      "pinterest_pin": {
+        "title": "Etekcity Digital Kitchen Food Scale — One Flat Stainless Platform That Replaces Half Your Measuring Cups",
+        "description": "Tired of guessing portion sizes, inconsistent baking results, and messy stacks of measuring cups? A slim digital scale measuring in grams, ounces, pounds, and milliliters with a responsive tare button for one-bowl prep and coffee ratios. Highlights: Fast 1-gram precision covering both baking ratios and nutrition tracking. Honest catch: Extra-wide dinner plates can overhang and partially shade the LCD readout. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Ditch 6 Measuring Cups",
+        "board": "Meal Prep Kitchen Hacks Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#MealPrepIdeas",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting guessing portion sizes, inconsistent baking results, and messy stacks of measuring cups — this under $15 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Etekcity tool.",
+          "3-10s: Close-up demo in action — highlight: Fast 1-gram precision covering both baking ratios and nutrition tracking.",
+          "10-15s: Show storage/cleanup payoff — Easy-wipe stainless steel deck slips vertically beside cutting boards. Keep it honest: Extra-wide dinner plates can overhang and partially shade the LCD readout.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "One Flat Stainless Platform That Replaces Half Your Measuring Cups. We ranked the Etekcity Digital Kitchen Food Scale for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#MealPrepIdeas",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Etekcity Digital Kitchen Food Scale** (Under $15 Tier) — One Flat Stainless Platform That Replaces Half Your Measuring Cups. A slim digital scale measuring in grams, ounces, pounds, and milliliters with a responsive tare button for one-bowl prep and coffee ratios. *Keep in mind:* Extra-wide dinner plates can overhang and partially shade the LCD readout.",
+      "generator_mode": "deterministic",
+      "demand_score": 85,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 9
+    },
+    "thermopro-tp03-thermometer": {
+      "seo_meta_description": "ThermoPro TP03 Instant-Read Meat Thermometer (Under $25 Tier): Honest breakdown of who should buy it, how it fixes dry overcooked chicken breasts, nervous gr...",
+      "editorial_angle": "Built to solve one stubborn habit: Dry overcooked chicken breasts, nervous grilling, and slicing steaks open just to check doneness. Best matched for Anyone cooking chicken, burgers, steaks, roasted veggies, or baking bread who wants repeatable results.",
+      "pinterest_pin": {
+        "title": "ThermoPro TP03 Instant-Read Meat Thermometer — End Dry Chicken and Steak Guesswork in Under Five Seconds",
+        "description": "Tired of dry overcooked chicken breasts, nervous grilling, and slicing steaks open just to check doneness? A fold-out stainless probe with a bright backlit display and magnetic back that delivers reliable internal temperature readings straight from the fridge door. Highlights: Bright backlit display stays legible over evening grills and dim ovens. Honest catch: Hand-wash the probe only; avoid leaving the body submerged in sink water. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Zero Dry Chicken Nights",
+        "board": "Everyday Cooking Tools Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#CookingTools",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting dry overcooked chicken breasts, nervous grilling, and slicing steaks open just to check doneness — this under $25 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the ThermoPro tool.",
+          "3-10s: Close-up demo in action — highlight: Bright backlit display stays legible over evening grills and dim ovens.",
+          "10-15s: Show storage/cleanup payoff — Folding probe protects drawers and powers off automatically when tucked away. Keep it honest: Hand-wash the probe only; avoid leaving the body submerged in sink water.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "End Dry Chicken and Steak Guesswork in Under Five Seconds. We ranked the ThermoPro TP03 Instant-Read Meat Thermometer for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#CookingTools",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**ThermoPro TP03 Instant-Read Meat Thermometer** (Under $25 Tier) — End Dry Chicken and Steak Guesswork in Under Five Seconds. A fold-out stainless probe with a bright backlit display and magnetic back that delivers reliable internal temperature readings straight from the fridge door. *Keep in mind:* Hand-wash the probe only; avoid leaving the body submerged in sink water.",
+      "generator_mode": "deterministic",
+      "demand_score": 88,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 5
+    },
+    "snap-n-strain-colander": {
+      "seo_meta_description": "Kitchen Gizmo Snap 'N Strain Clip-On Silicone Strainer (Under $15 Tier): Honest breakdown of who should buy it, how it fixes oversized colanders eating entir...",
+      "editorial_angle": "Built to solve one stubborn habit: Oversized colanders eating entire cabinets and steamy pasta spills while juggling a heavy pot. Best matched for Apartment cooks, dorm setups, RV kitchens, and anyone who dreads digging out a bulky metal colander.",
+      "pinterest_pin": {
+        "title": "Kitchen Gizmo Snap 'N Strain Clip-On Silicone Strainer — Clip It to the Rim and Reclaim an Entire Cabinet Shelf",
+        "description": "Tired of oversized colanders eating entire cabinets and steamy pasta spills while juggling a heavy pot? A heat-resistant silicone crescent strainer that snaps onto round pots, pans, and bowls so you can drain pasta or ground beef safely with both hands. Highlights: Saves a dramatic chunk of storage space in cramped apartment kitchens. Honest catch: Not suited for rinsing fine grains like quinoa or delicate berries. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Free Up a Whole Cabinet",
+        "board": "Small Apartment Kitchen Finds",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#SmallKitchenHacks",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting oversized colanders eating entire cabinets and steamy pasta spills while juggling a heavy pot — this under $15 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Kitchen Gizmo tool.",
+          "3-10s: Close-up demo in action — highlight: Saves a dramatic chunk of storage space in cramped apartment kitchens.",
+          "10-15s: Show storage/cleanup payoff — Dishwasher-safe silicone resists heat from boiling pasta and hot pan grease. Keep it honest: Not suited for rinsing fine grains like quinoa or delicate berries.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "Clip It to the Rim and Reclaim an Entire Cabinet Shelf. We ranked the Kitchen Gizmo Snap 'N Strain Clip-On Silicone Strainer for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#SmallKitchenHacks",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Kitchen Gizmo Snap 'N Strain Clip-On Silicone Strainer** (Under $15 Tier) — Clip It to the Rim and Reclaim an Entire Cabinet Shelf. A heat-resistant silicone crescent strainer that snaps onto round pots, pans, and bowls so you can drain pasta or ground beef safely with both hands. *Keep in mind:* Not suited for rinsing fine grains like quinoa or delicate berries.",
+      "generator_mode": "deterministic",
+      "demand_score": 88,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 4
+    },
+    "fullstar-vegetable-chopper": {
+      "seo_meta_description": "Fullstar 4-in-1 Vegetable Chopper (Under $25 Tier): Honest breakdown of who should buy it, how it fixes slow, uneven onion dicing and cutting boards overflow...",
+      "editorial_angle": "Built to solve one stubborn habit: Slow, uneven onion dicing and cutting boards overflowing with stray veggies before dinner even starts. Best matched for Busy families, Sunday batch-preppers, salsa lovers, and anyone who hates chopping onions by hand.",
+      "pinterest_pin": {
+        "title": "Fullstar 4-in-1 Vegetable Chopper — Uniform Dice for Salsa, Stir-Fry, and Meal Prep in One Press",
+        "description": "Tired of slow, uneven onion dicing and cutting boards overflowing with stray veggies before dinner even starts? A catch-tray food chopper with interchangeable stainless grids that turns onions, peppers, cucumbers, and carrots into neat cubes in seconds. Highlights: Produces crisp, restaurant-even dices that cook uniformly in the skillet. Honest catch: Needs a solid counter press and quartered hard veggies like sweet potatoes. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Dice Onions in 10 Seconds",
+        "board": "Meal Prep Kitchen Hacks Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#MealPrepIdeas",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting slow, uneven onion dicing and cutting boards overflowing with stray veggies before dinner even starts — this under $25 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Fullstar tool.",
+          "3-10s: Close-up demo in action — highlight: Produces crisp, restaurant-even dices that cook uniformly in the skillet.",
+          "10-15s: Show storage/cleanup payoff — Clear catch tray keeps watery onions and tomato seeds off the counter. Keep it honest: Needs a solid counter press and quartered hard veggies like sweet potatoes.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "Uniform Dice for Salsa, Stir-Fry, and Meal Prep in One Press. We ranked the Fullstar 4-in-1 Vegetable Chopper for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#MealPrepIdeas",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Fullstar 4-in-1 Vegetable Chopper** (Under $25 Tier) — Uniform Dice for Salsa, Stir-Fry, and Meal Prep in One Press. A catch-tray food chopper with interchangeable stainless grids that turns onions, peppers, cucumbers, and carrots into neat cubes in seconds. *Keep in mind:* Needs a solid counter press and quartered hard veggies like sweet potatoes.",
+      "generator_mode": "deterministic",
+      "demand_score": 89,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 2
+    },
+    "oxo-swivel-peeler": {
+      "seo_meta_description": "OXO Good Grips Swivel Vegetable Peeler (Under $15 Tier): Honest breakdown of who should buy it, how it fixes dull, slippery peelers that bruise potatoes, str...",
+      "editorial_angle": "Built to solve one stubborn habit: Dull, slippery peelers that bruise potatoes, strain wet hands, and waste half the vegetable. Best matched for Literally any home kitchen replacing a tired, rattling dollar-store peeler.",
+      "pinterest_pin": {
+        "title": "OXO Good Grips Swivel Vegetable Peeler — The Boring Drawer Essential That Quietly Upgrades Every Meal",
+        "description": "Tired of dull, slippery peelers that bruise potatoes, strain wet hands, and waste half the vegetable? An ergonomic, cushioned-grip peeler with a sharp Japanese stainless swivel blade that glides smoothly over potatoes, carrots, apples, and butternut squash. Highlights: Thick cushioned handle stays secure with wet or oily fingers. Honest catch: Straight-bar peelers are slightly faster than Y-peelers only if you prefer that wrist motion. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "The Quiet Prep Upgrade",
+        "board": "Meal Prep Kitchen Hacks Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#MealPrepIdeas",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting dull, slippery peelers that bruise potatoes, strain wet hands, and waste half the vegetable — this under $15 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the OXO tool.",
+          "3-10s: Close-up demo in action — highlight: Thick cushioned handle stays secure with wet or oily fingers.",
+          "10-15s: Show storage/cleanup payoff — Built-in potato eyer tip removes blemishes without reaching for a paring knife. Keep it honest: Straight-bar peelers are slightly faster than Y-peelers only if you prefer that wrist motion.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "The Boring Drawer Essential That Quietly Upgrades Every Meal. We ranked the OXO Good Grips Swivel Vegetable Peeler for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#MealPrepIdeas",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**OXO Good Grips Swivel Vegetable Peeler** (Under $15 Tier) — The Boring Drawer Essential That Quietly Upgrades Every Meal. An ergonomic, cushioned-grip peeler with a sharp Japanese stainless swivel blade that glides smoothly over potatoes, carrots, apples, and butternut squash. *Keep in mind:* Straight-bar peelers are slightly faster than Y-peelers only if you prefer that wrist motion.",
+      "generator_mode": "deterministic",
+      "demand_score": 80,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 12
+    },
+    "hario-v60-dripper": {
+      "seo_meta_description": "Hario V60 Plastic Coffee Dripper (Size 02) (Under $15 Tier): Honest breakdown of who should buy it, how it fixes muddy, stale drip-machine coffee and fragile...",
+      "editorial_angle": "Built to solve one stubborn habit: Muddy, stale drip-machine coffee and fragile ceramic brewers that steal brewing heat. Best matched for Coffee enthusiasts, remote workers, and travelers who want bright, clean cups without machine clutter.",
+      "pinterest_pin": {
+        "title": "Hario V60 Plastic Coffee Dripper (Size 02) — Why Baristas Often Prefer the Lightweight Plastic V60",
+        "description": "Tired of muddy, stale drip-machine coffee and fragile ceramic brewers that steal brewing heat? A featherlight, virtually unbreakable cone dripper with spiral ribs that keeps brew temperature steady for crisp, aromatic single-cup or two-cup pour-overs. Highlights: Retains brew heat better than ceramic cones while shrugging off travel drops. Honest catch: Requires conical paper filters sold separately for regular use. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Why Baristas Love Plastic",
+        "board": "Coffee Bar Upgrades Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#CoffeeHacks",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting muddy, stale drip-machine coffee and fragile ceramic brewers that steal brewing heat — this under $15 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Hario tool.",
+          "3-10s: Close-up demo in action — highlight: Retains brew heat better than ceramic cones while shrugging off travel drops.",
+          "10-15s: Show storage/cleanup payoff — Open spiral geometry gives you total control over strength and clarity. Keep it honest: Requires conical paper filters sold separately for regular use.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "Why Baristas Often Prefer the Lightweight Plastic V60. We ranked the Hario V60 Plastic Coffee Dripper (Size 02) for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#CoffeeHacks",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Hario V60 Plastic Coffee Dripper (Size 02)** (Under $15 Tier) — Why Baristas Often Prefer the Lightweight Plastic V60. A featherlight, virtually unbreakable cone dripper with spiral ribs that keeps brew temperature steady for crisp, aromatic single-cup or two-cup pour-overs. *Keep in mind:* Requires conical paper filters sold separately for regular use.",
+      "generator_mode": "deterministic",
+      "demand_score": 89,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 3
+    },
+    "dash-mini-waffle-maker": {
+      "seo_meta_description": "Dash Mini Waffle Maker (4-Inch) (Under $15 Tier): Honest breakdown of who should buy it, how it fixes full-size waffle irons hogging cabinets and turning out...",
+      "editorial_angle": "Built to solve one stubborn habit: Full-size waffle irons hogging cabinets and turning out way too much batter for one or two people. Best matched for Solo cooks, couples, college dorms, keto snackers, and easy gift-givers.",
+      "pinterest_pin": {
+        "title": "Dash Mini Waffle Maker (4-Inch) — Pocket-Sized Brunch Magic for Waffles, Hash Browns, and Chaffles",
+        "description": "Tired of full-size waffle irons hogging cabinets and turning out way too much batter for one or two people? A fast-heating four-inch dual nonstick iron that whips up single-serving waffles, crispy potato hash browns, and low-carb chaffles in minutes. Highlights: Heats up rapidly and stores upright on a narrow pantry shelf. Honest catch: Makes one personal waffle at a time, so batching for a crowd takes patience. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Single-Serve Brunch Hero",
+        "board": "Small Apartment Kitchen Finds",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#SmallKitchenHacks",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting full-size waffle irons hogging cabinets and turning out way too much batter for one or two people — this under $15 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Dash tool.",
+          "3-10s: Close-up demo in action — highlight: Heats up rapidly and stores upright on a narrow pantry shelf.",
+          "10-15s: Show storage/cleanup payoff — Versatile beyond sweet batter—crisp hash browns, paninis, and chaffles shine. Keep it honest: Makes one personal waffle at a time, so batching for a crowd takes patience.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "Pocket-Sized Brunch Magic for Waffles, Hash Browns, and Chaffles. We ranked the Dash Mini Waffle Maker (4-Inch) for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#SmallKitchenHacks",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Dash Mini Waffle Maker (4-Inch)** (Under $15 Tier) — Pocket-Sized Brunch Magic for Waffles, Hash Browns, and Chaffles. A fast-heating four-inch dual nonstick iron that whips up single-serving waffles, crispy potato hash browns, and low-carb chaffles in minutes. *Keep in mind:* Makes one personal waffle at a time, so batching for a crowd takes patience.",
+      "generator_mode": "deterministic",
+      "demand_score": 85,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 8
+    },
+    "microplane-classic-zester": {
+      "seo_meta_description": "Microplane Classic Zester & Grater (Under $25 Tier): Honest breakdown of who should buy it, how it fixes bitter white citrus pith, clumpy minced garlic, and...",
+      "editorial_angle": "Built to solve one stubborn habit: Bitter white citrus pith, clumpy minced garlic, and gummy box-grated Parmesan. Best matched for Home cooks who love bright pastas, tacos, roasted veggies, homemade dressings, and cocktails.",
+      "pinterest_pin": {
+        "title": "Microplane Classic Zester & Grater — Instant Restaurant-Level Flavor From Citrus, Garlic, and Hard Cheese",
+        "description": "Tired of bitter white citrus pith, clumpy minced garlic, and gummy box-grated parmesan? A photo-etched surgical-grade stainless blade that shaves feathery clouds of Parmesan, aromatic lemon zest, fresh ginger, nutmeg, and dark chocolate. Highlights: Floats bright lemon and lime zest cleanly off fruit without bitter white pith. Honest catch: Too fine for thick shredded cheddar used in nachos or mac and cheese. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Instant Flavor Upgrade",
+        "board": "Everyday Cooking Tools Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#CookingTools",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting bitter white citrus pith, clumpy minced garlic, and gummy box-grated parmesan — this under $25 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Microplane tool.",
+          "3-10s: Close-up demo in action — highlight: Floats bright lemon and lime zest cleanly off fruit without bitter white pith.",
+          "10-15s: Show storage/cleanup payoff — Turns hard Parmesan or pecorino into airy clouds that melt immediately on pasta. Keep it honest: Too fine for thick shredded cheddar used in nachos or mac and cheese.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "Instant Restaurant-Level Flavor From Citrus, Garlic, and Hard Cheese. We ranked the Microplane Classic Zester & Grater for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#CookingTools",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Microplane Classic Zester & Grater** (Under $25 Tier) — Instant Restaurant-Level Flavor From Citrus, Garlic, and Hard Cheese. A photo-etched surgical-grade stainless blade that shaves feathery clouds of Parmesan, aromatic lemon zest, fresh ginger, nutmeg, and dark chocolate. *Keep in mind:* Too fine for thick shredded cheddar used in nachos or mac and cheese.",
+      "generator_mode": "deterministic",
+      "demand_score": 87,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 7
+    },
+    "bodum-brazil-french-press": {
+      "seo_meta_description": "Bodum Brazil 8-Cup French Press (34 oz) (Under $25 Tier): Honest breakdown of who should buy it, how it fixes paper filter waste, thin watery coffee, and sin...",
+      "editorial_angle": "Built to solve one stubborn habit: Paper filter waste, thin watery coffee, and single-cup brewers that cannot serve two people. Best matched for Bold-coffee drinkers, tea lovers, couples, and anyone cutting back on disposable pods.",
+      "pinterest_pin": {
+        "title": "Bodum Brazil 8-Cup French Press (34 oz) — Rich Full-Bodied Coffee for Two (or One Big Morning) With Zero Filters",
+        "description": "Tired of paper filter waste, thin watery coffee, and single-cup brewers that cannot serve two people? A classic borosilicate glass carafe and stainless mesh plunger that extracts rich natural coffee oils for bold hot brews, loose-leaf tea, or overnight cold brew. Highlights: Zero paper filters or pods to reorder—just coarse coffee grounds and hot water. Honest catch: Leaves slight fine sediment at the bottom of the cup if grounds are too fine. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Bold Coffee, Zero Pods",
+        "board": "Coffee Bar Upgrades Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#CoffeeHacks",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting paper filter waste, thin watery coffee, and single-cup brewers that cannot serve two people — this under $25 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Bodum tool.",
+          "3-10s: Close-up demo in action — highlight: Zero paper filters or pods to reorder—just coarse coffee grounds and hot water.",
+          "10-15s: Show storage/cleanup payoff — Generous 34-ounce capacity brews multiple mugs or overnight fridge cold brew. Keep it honest: Leaves slight fine sediment at the bottom of the cup if grounds are too fine.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "Rich Full-Bodied Coffee for Two (or One Big Morning) With Zero Filters. We ranked the Bodum Brazil 8-Cup French Press (34 oz) for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#CoffeeHacks",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Bodum Brazil 8-Cup French Press (34 oz)** (Under $25 Tier) — Rich Full-Bodied Coffee for Two (or One Big Morning) With Zero Filters. A classic borosilicate glass carafe and stainless mesh plunger that extracts rich natural coffee oils for bold hot brews, loose-leaf tea, or overnight cold brew. *Keep in mind:* Leaves slight fine sediment at the bottom of the cup if grounds are too fine.",
+      "generator_mode": "deterministic",
+      "demand_score": 83,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 10
+    },
+    "dash-rapid-egg-cooker": {
+      "seo_meta_description": "Dash Rapid Egg Cooker (6-Egg Capacity) (Under $25 Tier): Honest breakdown of who should buy it, how it fixes waiting for pots to boil, guessing soft vs. hard...",
+      "editorial_angle": "Built to solve one stubborn habit: Waiting for pots to boil, guessing soft vs. hard yolks, and fighting stubborn eggshells every morning. Best matched for High-protein breakfast routines, fitness meal preppers, busy parents, and ramen fans.",
+      "pinterest_pin": {
+        "title": "Dash Rapid Egg Cooker (6-Egg Capacity) — Easy-Peel Soft, Medium, or Hard Eggs Without Watching a Pot",
+        "description": "Tired of waiting for pots to boil, guessing soft vs. hard yolks, and fighting stubborn eggshells every morning? A palm-sized countertop steamer that nails up to six soft, medium, or hard-boiled eggs—plus poached eggs or mini omelets—with automatic shutoff chime. Highlights: Set-and-forget steam cycle frees you up to shower or brew coffee while breakfast cooks. Honest catch: Built-in alert buzzer is noticeably cheerful and loud in quiet early mornings. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Easy-Peel Eggs Every Time",
+        "board": "Meal Prep Kitchen Hacks Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#MealPrepIdeas",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting waiting for pots to boil, guessing soft vs. hard yolks, and fighting stubborn eggshells every morning — this under $25 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Dash tool.",
+          "3-10s: Close-up demo in action — highlight: Set-and-forget steam cycle frees you up to shower or brew coffee while breakfast cooks.",
+          "10-15s: Show storage/cleanup payoff — Consistently easier-to-peel shells than traditional stovetop boiling. Keep it honest: Built-in alert buzzer is noticeably cheerful and loud in quiet early mornings.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "Easy-Peel Soft, Medium, or Hard Eggs Without Watching a Pot. We ranked the Dash Rapid Egg Cooker (6-Egg Capacity) for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#MealPrepIdeas",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Dash Rapid Egg Cooker (6-Egg Capacity)** (Under $25 Tier) — Easy-Peel Soft, Medium, or Hard Eggs Without Watching a Pot. A palm-sized countertop steamer that nails up to six soft, medium, or hard-boiled eggs—plus poached eggs or mini omelets—with automatic shutoff chime. *Keep in mind:* Built-in alert buzzer is noticeably cheerful and loud in quiet early mornings.",
+      "generator_mode": "deterministic",
+      "demand_score": 87,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 6
+    },
+    "lodge-silicone-handle-holder": {
+      "seo_meta_description": "Lodge Silicone Hot Handle Holder (Under $15 Tier): Honest breakdown of who should buy it, how it fixes scorched palms from forgetfully grabbing screaming-hot...",
+      "editorial_angle": "Built to solve one stubborn habit: Scorched palms from forgetfully grabbing screaming-hot cast-iron handles with a thin damp towel. Best matched for Cast-iron skillet owners, weeknight searing fans, and thoughtful add-on gifts for new cooks.",
+      "pinterest_pin": {
+        "title": "Lodge Silicone Hot Handle Holder — The Tiny Silicone Sleeve Every Cast-Iron Skillet Needs",
+        "description": "Tired of scorched palms from forgetfully grabbing screaming-hot cast-iron handles with a thin damp towel? A snug, heat-resistant silicone grip that slides straight over traditional cast-iron skillet handles so moving heavy pans feels steady and safe. Highlights: Textured interior ribs grip heavy cast-iron handles securely with zero slip. Honest catch: Designed strictly for stovetop shifting—remove it before placing the skillet inside a hot oven. Browse our full pros/cons review and check the live listing in the Under $25 tier. As an Amazon Associate I earn from qualifying purchases.",
+        "overlay_hook": "Save Your Hands From Cast Iron",
+        "board": "Everyday Cooking Tools Under $25",
+        "hashtags": [
+          "#KitchenFindsUnder25",
+          "#AmazonKitchenFinds",
+          "#CookingTools",
+          "#SmartHomeKitchen",
+          "#Countertop25"
+        ]
+      },
+      "short_video_script": {
+        "hook_3s": "Stop fighting scorched palms from forgetfully grabbing screaming-hot cast-iron handles with a thin damp towel — this under $15 tier upgrade fixes it fast.",
+        "demo_beats": [
+          "0-3s: Show the daily annoyance before reaching for the Lodge tool.",
+          "3-10s: Close-up demo in action — highlight: Textured interior ribs grip heavy cast-iron handles securely with zero slip.",
+          "10-15s: Show storage/cleanup payoff — Tosses straight into the dishwasher after messy bacon or sear nights. Keep it honest: Designed strictly for stovetop shifting—remove it before placing the skillet inside a hot oven.",
+          "15-20s: On-screen text: 'Under $25 Tier — link in bio to check live Amazon price.'"
+        ],
+        "cta": "Full honest review & live price link via Countertop25 in bio (affiliate link).",
+        "caption": "The Tiny Silicone Sleeve Every Cast-Iron Skillet Needs. We ranked the Lodge Silicone Hot Handle Holder for real daily payoff, small-space fit, and honest tradeoffs. #ad #AmazonFinds",
+        "hashtags": [
+          "#KitchenGadgets",
+          "#AmazonFinds",
+          "#Under25Finds",
+          "#CookingTools",
+          "#KitchenUpgrade"
+        ]
+      },
+      "newsletter_blurb": "**Lodge Silicone Hot Handle Holder** (Under $15 Tier) — The Tiny Silicone Sleeve Every Cast-Iron Skillet Needs. A snug, heat-resistant silicone grip that slides straight over traditional cast-iron skillet handles so moving heavy pans feels steady and safe. *Keep in mind:* Designed strictly for stovetop shifting—remove it before placing the skillet inside a hot oven.",
+      "generator_mode": "deterministic",
+      "demand_score": 83,
+      "generated_at": "2026-12-31T00:57:42Z",
+      "priority_rank": 11
+    }
+  }
+}

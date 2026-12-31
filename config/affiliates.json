@@ -1,0 +1,40 @@
+{
+  "site_name": "Countertop25",
+  "site_tagline": "Smart Kitchen & Coffee Finds Under $25",
+  "site_description": "Twelve everyday kitchen and coffee upgrades in the Under $25 tier, ranked for real utility, compactness, and fast daily payoff — with transparent pros, cons, and live store links.",
+  "site_url": "https://ivanzitus.github.io/countertop25",
+  "base_path": "",
+  "amazon_us_tag": "YOURTAG-20",
+  "analytics_beacon_url": "",
+  "disclosure_short": "As an Amazon Associate I earn from qualifying purchases.",
+  "disclosure_full": "As an Amazon Associate I earn from qualifying purchases. We may also earn a small commission from partner links at no extra cost to you. Product availability and prices fluctuate on retailer sites—always check the live listing before buying.",
+  "networks": {
+    "amazon": {
+      "label": "Amazon US",
+      "cta": "Check Live Price on Amazon",
+      "url_template": "https://www.amazon.com/dp/{asin}?tag={amazon_us_tag}",
+      "search_template": "https://www.amazon.com/s?k={query}&tag={amazon_us_tag}",
+      "enabled": true
+    },
+    "temu": {
+      "label": "Temu US",
+      "cta": "Check Deal on Temu",
+      "base_env": "TEMU_AFFILIATE_BASE",
+      "url_template": "",
+      "enabled": false
+    },
+    "impact": {
+      "label": "Brand Direct",
+      "cta": "Compare Brand Direct",
+      "base_env": "IMPACT_PARTNER_BASE",
+      "url_template": "",
+      "enabled": false
+    },
+    "brand_direct": {
+      "label": "Official Store",
+      "cta": "Visit Official Store",
+      "url_template": "",
+      "enabled": false
+    }
+  }
+}

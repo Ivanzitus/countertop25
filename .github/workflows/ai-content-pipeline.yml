@@ -1,0 +1,71 @@
+name: AI Content Pipeline
+
+on:
+  schedule:
+    - cron: "0 13 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      candidate_name:
+        description: "Optional new product name to add"
+        required: false
+        default: ""
+      category:
+        description: "Category ID (coffee, meal-prep, cooking, space-savers)"
+        required: false
+        default: "cooking"
+      problem:
+        description: "Core problem solved (required if candidate_name is provided)"
+        required: false
+        default: ""
+      asin:
+        description: "Optional 10-character Amazon US ASIN"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      SITE_URL: "https://ivanzitus.github.io/countertop25"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run AI content & scoring pipeline
+        run: |
+          if [ -n "${{ inputs.candidate_name }}" ] && [ -n "${{ inputs.problem }}" ]; then
+            python3 scripts/ai_pipeline.py \
+              --add-candidate "${{ inputs.candidate_name }}" \
+              --category "${{ inputs.category }}" \
+              --problem "${{ inputs.problem }}" \
+              --asin "${{ inputs.asin }}"
+          else
+            python3 scripts/ai_pipeline.py
+          fi
+
+      - name: Validate compliance and build
+        run: |
+          python3 scripts/build_site.py --base-path "/countertop25"
+          python3 -m unittest discover -s tests -v
+
+      - name: Commit updated content if changed
+        run: |
+          if [ -n "$(git status --porcelain data/ content/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ content/
+            git commit -m "chore(ai): refresh generated affiliate content and exports"
+            git push
+          else
+            echo "No changes to commit."
+          fi

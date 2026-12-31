@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "market": "US",
+  "niche": "Kitchen & Coffee Finds Under $25",
+  "categories": [
+    {
+      "id": "coffee",
+      "label": "Coffee & Latte",
+      "short_label": "Coffee",
+      "description": "Cafe-style foam, crisp pour-overs, and full-bodied brews without bulky espresso machines."
+    },
+    {
+      "id": "meal-prep",
+      "label": "Meal Prep",
+      "short_label": "Meal Prep",
+      "description": "Speed up chopping, portioning, and weekday breakfasts so home cooking beats takeout."
+    },
+    {
+      "id": "cooking",
+      "label": "Cooking",
+      "short_label": "Cooking",
+      "description": "Precision heat checks, sharper citrus zest, and safer skillet handling for everyday meals."
+    },
+    {
+      "id": "space-savers",
+      "label": "Space Savers",
+      "short_label": "Space Savers",
+      "description": "Compact upgrades engineered for small apartments, tight drawers, and single-burner setups."
+    }
+  ],
+  "products": [
+    {
+      "slug": "zulay-milk-frother",
+      "name": "Zulay Kitchen Original Milk Frother",
+      "brand": "Zulay Kitchen",
+      "asin": "B09ZPTHX71",
+      "search_query": "Zulay Kitchen Original Milk Frother handheld",
+      "category": "coffee",
+      "price_tier": "Under $15 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "frother",
+      "impulse_signals": {
+        "problem_urgency": 9,
+        "visual_demo_score": 10,
+        "giftability": 9,
+        "repeat_or_halo_score": 9,
+        "compactness": 10
+      },
+      "problem_solved": "Flat home coffee and lumpy matcha or protein powders without buying a bulky countertop steamer.",
+      "headline": "Coffeehouse Microfoam in Fifteen Seconds Flat",
+      "summary": "A slim battery-powered whisk that turns warm or cold milk into velvety foam directly inside your mug, then tucks into a utensil drawer.",
+      "why_it_works": "Instead of heating pipes, steam wands, or carafe attachments, a high-RPM stainless steel spiral aerates milk in any tall cup. It works just as well for matcha, hot cocoa, collagen, and salad dressings.",
+      "pros": [
+        "Whips silky foam in roughly 15 to 20 seconds across dairy and oat milk",
+        "Zero counter footprint—fits inside any standard utensil drawer",
+        "Rinses clean in seconds by spinning the whisk head in warm soapy water"
+      ],
+      "cons": [
+        "Runs on replaceable AA batteries rather than a rechargeable USB-C cell",
+        "Produces foam rather than steamed-hot milk, so you still warm the milk separately"
+      ],
+      "best_for": "Daily latte drinkers, iced-coffee fans, and matcha lovers who want to skip the daily coffeehouse run.",
+      "skip_if": "You want pressurized microfoam poured directly at barista temperature with zero separate heating step.",
+      "alternative_slug": "hario-v60-dripper",
+      "finder_tags": ["coffee", "tiny-kitchen", "quick-habit", "gift", "daily-ritual", "beginner"],
+      "palette": {
+        "accent": "#9E4224",
+        "surface": "#F6EAE2"
+      },
+      "secondary_offers": [
+        {
+          "network": "impact",
+          "label": "Compare Brand Direct",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "etekcity-food-scale",
+      "name": "Etekcity Digital Kitchen Food Scale",
+      "brand": "Etekcity",
+      "asin": "B0113UZJE2",
+      "search_query": "Etekcity Digital Kitchen Scale stainless steel grams ounces",
+      "category": "meal-prep",
+      "price_tier": "Under $15 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "scale",
+      "impulse_signals": {
+        "problem_urgency": 8,
+        "visual_demo_score": 8,
+        "giftability": 7,
+        "repeat_or_halo_score": 10,
+        "compactness": 9
+      },
+      "problem_solved": "Guessing portion sizes, inconsistent baking results, and messy stacks of measuring cups.",
+      "headline": "One Flat Stainless Platform That Replaces Half Your Measuring Cups",
+      "summary": "A slim digital scale measuring in grams, ounces, pounds, and milliliters with a responsive tare button for one-bowl prep and coffee ratios.",
+      "why_it_works": "Weighing ingredients straight into a mixing bowl removes guesswork from sourdough, macro tracking, and pour-over coffee ratios while slashing dishwashing clutter after dinner.",
+      "pros": [
+        "Fast 1-gram precision covering both baking ratios and nutrition tracking",
+        "Easy-wipe stainless steel deck slips vertically beside cutting boards",
+        "Simple tare function zeroes out bowls and mugs in a single press"
+      ],
+      "cons": [
+        "Extra-wide dinner plates can overhang and partially shade the LCD readout",
+        "Not waterproof, so wipe clean with a damp cloth instead of soaking"
+      ],
+      "best_for": "Meal preppers, home bakers, macro trackers, and pour-over coffee nerds dialing in bean-to-water ratios.",
+      "skip_if": "You need a built-in espresso shot timer and 0.1-gram sensitivity for competitive specialty brewing.",
+      "alternative_slug": "fullstar-vegetable-chopper",
+      "finder_tags": ["meal-prep", "coffee", "tiny-kitchen", "precision", "daily-ritual", "beginner"],
+      "palette": {
+        "accent": "#2F5D46",
+        "surface": "#E6EFEA"
+      },
+      "secondary_offers": [
+        {
+          "network": "impact",
+          "label": "Compare Brand Direct",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "thermopro-tp03-thermometer",
+      "name": "ThermoPro TP03 Instant-Read Meat Thermometer",
+      "brand": "ThermoPro",
+      "asin": "B01IHHLB3W",
+      "search_query": "ThermoPro TP03 Digital Instant Read Meat Thermometer",
+      "category": "cooking",
+      "price_tier": "Under $25 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "thermometer",
+      "impulse_signals": {
+        "problem_urgency": 9,
+        "visual_demo_score": 8,
+        "giftability": 9,
+        "repeat_or_halo_score": 9,
+        "compactness": 9
+      },
+      "problem_solved": "Dry overcooked chicken breasts, nervous grilling, and slicing steaks open just to check doneness.",
+      "headline": "End Dry Chicken and Steak Guesswork in Under Five Seconds",
+      "summary": "A fold-out stainless probe with a bright backlit display and magnetic back that delivers reliable internal temperature readings straight from the fridge door.",
+      "why_it_works": "Color alone lies—especially on weeknight chicken, thick pork chops, and baked salmon. A quick probe check hits juicy target temps every single time without losing resting juices.",
+      "pros": [
+        "Bright backlit display stays legible over evening grills and dim ovens",
+        "Folding probe protects drawers and powers off automatically when tucked away",
+        "Built-in magnet keeps it parked on the fridge or range hood for instant grabs"
+      ],
+      "cons": [
+        "Hand-wash the probe only; avoid leaving the body submerged in sink water",
+        "Slightly slower than pro-tier thermocouple pens, though plenty fast for home cooks"
+      ],
+      "best_for": "Anyone cooking chicken, burgers, steaks, roasted veggies, or baking bread who wants repeatable results.",
+      "skip_if": "You want a leave-in wireless probe connected to a smartphone app during eight-hour smoker sessions.",
+      "alternative_slug": "lodge-silicone-handle-holder",
+      "finder_tags": ["cooking", "precision", "gift", "daily-ritual", "beginner", "weeknight"],
+      "palette": {
+        "accent": "#A63D2F",
+        "surface": "#F6E8E5"
+      },
+      "secondary_offers": [
+        {
+          "network": "impact",
+          "label": "Compare Brand Direct",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "snap-n-strain-colander",
+      "name": "Kitchen Gizmo Snap 'N Strain Clip-On Silicone Strainer",
+      "brand": "Kitchen Gizmo",
+      "asin": "B01MZ14LJV",
+      "search_query": "Kitchen Gizmo Snap N Strain clip on silicone strainer",
+      "category": "space-savers",
+      "price_tier": "Under $15 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "strainer",
+      "impulse_signals": {
+        "problem_urgency": 8,
+        "visual_demo_score": 10,
+        "giftability": 8,
+        "repeat_or_halo_score": 8,
+        "compactness": 10
+      },
+      "problem_solved": "Oversized colanders eating entire cabinets and steamy pasta spills while juggling a heavy pot.",
+      "headline": "Clip It to the Rim and Reclaim an Entire Cabinet Shelf",
+      "summary": "A heat-resistant silicone crescent strainer that snaps onto round pots, pans, and bowls so you can drain pasta or ground beef safely with both hands.",
+      "why_it_works": "Bulky bowl colanders waste prime cabinet real estate and force you to pour boiling water awkwardly one-handed. Two spring clips lock this lightweight lip right onto your existing cookware.",
+      "pros": [
+        "Saves a dramatic chunk of storage space in cramped apartment kitchens",
+        "Dishwasher-safe silicone resists heat from boiling pasta and hot pan grease",
+        "Two-handed grip feels safer and cleaner when draining heavy stockpots"
+      ],
+      "cons": [
+        "Not suited for rinsing fine grains like quinoa or delicate berries",
+        "Requires a brief snap-and-check on extra-thin rimless mixing bowls"
+      ],
+      "best_for": "Apartment cooks, dorm setups, RV kitchens, and anyone who dreads digging out a bulky metal colander.",
+      "skip_if": "You regularly rinse bulk rice, quinoa, or large bowls of fresh salad greens.",
+      "alternative_slug": "dash-mini-waffle-maker",
+      "finder_tags": ["space-savers", "tiny-kitchen", "cooking", "weeknight", "gift", "beginner"],
+      "palette": {
+        "accent": "#3C6E58",
+        "surface": "#E8F1EC"
+      },
+      "secondary_offers": [
+        {
+          "network": "temu",
+          "label": "Check Similar Deal",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "fullstar-vegetable-chopper",
+      "name": "Fullstar 4-in-1 Vegetable Chopper",
+      "brand": "Fullstar",
+      "asin": "B0764HS4SL",
+      "search_query": "Fullstar Vegetable Chopper 4 in 1 dicer",
+      "category": "meal-prep",
+      "price_tier": "Under $25 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "chopper",
+      "impulse_signals": {
+        "problem_urgency": 9,
+        "visual_demo_score": 10,
+        "giftability": 8,
+        "repeat_or_halo_score": 9,
+        "compactness": 7
+      },
+      "problem_solved": "Slow, uneven onion dicing and cutting boards overflowing with stray veggies before dinner even starts.",
+      "headline": "Uniform Dice for Salsa, Stir-Fry, and Meal Prep in One Press",
+      "summary": "A catch-tray food chopper with interchangeable stainless grids that turns onions, peppers, cucumbers, and carrots into neat cubes in seconds.",
+      "why_it_works": "One firm press sends produce straight through a razor-sharp grid into the clear storage bin below—cutting prep time sharply on taco night, batch soups, and weekday grain bowls.",
+      "pros": [
+        "Produces crisp, restaurant-even dices that cook uniformly in the skillet",
+        "Clear catch tray keeps watery onions and tomato seeds off the counter",
+        "Included cleaning fork clears stuck veggie bits from between blade slots"
+      ],
+      "cons": [
+        "Needs a solid counter press and quartered hard veggies like sweet potatoes",
+        "Takes a minute of rinsing and takes up more shelf height than a single knife"
+      ],
+      "best_for": "Busy families, Sunday batch-preppers, salsa lovers, and anyone who hates chopping onions by hand.",
+      "skip_if": "You genuinely enjoy relaxing knife work for one or two small servings a night.",
+      "alternative_slug": "oxo-swivel-peeler",
+      "finder_tags": ["meal-prep", "weeknight", "cooking", "family", "gift"],
+      "palette": {
+        "accent": "#2E6A4E",
+        "surface": "#E6F0EA"
+      },
+      "secondary_offers": [
+        {
+          "network": "temu",
+          "label": "Check Similar Deal",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "oxo-swivel-peeler",
+      "name": "OXO Good Grips Swivel Vegetable Peeler",
+      "brand": "OXO",
+      "asin": "B00004OCIP",
+      "search_query": "OXO Good Grips Swivel Peeler",
+      "category": "meal-prep",
+      "price_tier": "Under $15 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "peeler",
+      "impulse_signals": {
+        "problem_urgency": 7,
+        "visual_demo_score": 7,
+        "giftability": 6,
+        "repeat_or_halo_score": 10,
+        "compactness": 10
+      },
+      "problem_solved": "Dull, slippery peelers that bruise potatoes, strain wet hands, and waste half the vegetable.",
+      "headline": "The Boring Drawer Essential That Quietly Upgrades Every Meal",
+      "summary": "An ergonomic, cushioned-grip peeler with a sharp Japanese stainless swivel blade that glides smoothly over potatoes, carrots, apples, and butternut squash.",
+      "why_it_works": "Most kitchens fight a dull inherited peeler for years. Replacing it with a flexible swivel blade and non-slip handle makes quick prep feel effortless—even when hands are wet.",
+      "pros": [
+        "Thick cushioned handle stays secure with wet or oily fingers",
+        "Built-in potato eyer tip removes blemishes without reaching for a paring knife",
+        "Swivel blade hugs curved produce with thin, low-waste ribbons"
+      ],
+      "cons": [
+        "Straight-bar peelers are slightly faster than Y-peelers only if you prefer that wrist motion",
+        "Soft grip eventually shows age after years of harsh high-heat dishwasher cycles"
+      ],
+      "best_for": "Literally any home kitchen replacing a tired, rattling dollar-store peeler.",
+      "skip_if": "You strongly prefer a compact Y-shaped peeler for long zucchini ribbons.",
+      "alternative_slug": "microplane-classic-zester",
+      "finder_tags": ["meal-prep", "tiny-kitchen", "cooking", "daily-ritual", "beginner", "weeknight"],
+      "palette": {
+        "accent": "#5A5047",
+        "surface": "#EFEBE6"
+      },
+      "secondary_offers": []
+    },
+    {
+      "slug": "hario-v60-dripper",
+      "name": "Hario V60 Plastic Coffee Dripper (Size 02)",
+      "brand": "Hario",
+      "asin": "B001RBTSMM",
+      "search_query": "Hario V60 plastic coffee dripper 02 clear",
+      "category": "coffee",
+      "price_tier": "Under $15 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "v60",
+      "impulse_signals": {
+        "problem_urgency": 8,
+        "visual_demo_score": 9,
+        "giftability": 8,
+        "repeat_or_halo_score": 10,
+        "compactness": 9
+      },
+      "problem_solved": "Muddy, stale drip-machine coffee and fragile ceramic brewers that steal brewing heat.",
+      "headline": "Why Baristas Often Prefer the Lightweight Plastic V60",
+      "summary": "A featherlight, virtually unbreakable cone dripper with spiral ribs that keeps brew temperature steady for crisp, aromatic single-cup or two-cup pour-overs.",
+      "why_it_works": "Plastic absorbs far less heat than thick ceramic or glass, which helps maintain optimal extraction temperature. Spiral ridges keep paper filters from choking airflow for a clean, sweet finish.",
+      "pros": [
+        "Retains brew heat better than ceramic cones while shrugging off travel drops",
+        "Open spiral geometry gives you total control over strength and clarity",
+        "Packs flat for office desks, camping trips, and hotel mornings"
+      ],
+      "cons": [
+        "Requires conical paper filters sold separately for regular use",
+        "Best results come with a controlled pour—even a small spouted kettle helps"
+      ],
+      "best_for": "Coffee enthusiasts, remote workers, and travelers who want bright, clean cups without machine clutter.",
+      "skip_if": "You want one-button automated brewing before you open your eyes.",
+      "alternative_slug": "bodum-brazil-french-press",
+      "finder_tags": ["coffee", "tiny-kitchen", "precision", "daily-ritual", "gift"],
+      "palette": {
+        "accent": "#B84A27",
+        "surface": "#F8ECE6"
+      },
+      "secondary_offers": [
+        {
+          "network": "impact",
+          "label": "Compare Brand Direct",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "dash-mini-waffle-maker",
+      "name": "Dash Mini Waffle Maker (4-Inch)",
+      "brand": "Dash",
+      "asin": "B0169N1YNS",
+      "search_query": "Dash Mini Waffle Maker 4 inch",
+      "category": "space-savers",
+      "price_tier": "Under $15 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "waffle",
+      "impulse_signals": {
+        "problem_urgency": 6,
+        "visual_demo_score": 10,
+        "giftability": 10,
+        "repeat_or_halo_score": 8,
+        "compactness": 9
+      },
+      "problem_solved": "Full-size waffle irons hogging cabinets and turning out way too much batter for one or two people.",
+      "headline": "Pocket-Sized Brunch Magic for Waffles, Hash Browns, and Chaffles",
+      "summary": "A fast-heating four-inch dual nonstick iron that whips up single-serving waffles, crispy potato hash browns, and low-carb chaffles in minutes.",
+      "why_it_works": "Single-serve portions remove the drag of hauling out a giant appliance just for a quick Saturday breakfast or crispy snack. Dual nonstick plates wipe clean after cooling.",
+      "pros": [
+        "Heats up rapidly and stores upright on a narrow pantry shelf",
+        "Versatile beyond sweet batter—crisp hash browns, paninis, and chaffles shine",
+        "Classic housewarming, college dorm, and white-elephant crowd pleaser"
+      ],
+      "cons": [
+        "Makes one personal waffle at a time, so batching for a crowd takes patience",
+        "No power switch or browning dial—simply unplug when the indicator cycles"
+      ],
+      "best_for": "Solo cooks, couples, college dorms, keto snackers, and easy gift-givers.",
+      "skip_if": "You regularly serve four-person Sunday brunch simultaneously.",
+      "alternative_slug": "dash-rapid-egg-cooker",
+      "finder_tags": ["space-savers", "tiny-kitchen", "gift", "quick-habit", "beginner"],
+      "palette": {
+        "accent": "#B33B2A",
+        "surface": "#F7EAE6"
+      },
+      "secondary_offers": []
+    },
+    {
+      "slug": "microplane-classic-zester",
+      "name": "Microplane Classic Zester & Grater",
+      "brand": "Microplane",
+      "asin": "B00004S7V8",
+      "search_query": "Microplane Classic Zester Grater stainless steel",
+      "category": "cooking",
+      "price_tier": "Under $25 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "zester",
+      "impulse_signals": {
+        "problem_urgency": 7,
+        "visual_demo_score": 9,
+        "giftability": 9,
+        "repeat_or_halo_score": 9,
+        "compactness": 10
+      },
+      "problem_solved": "Bitter white citrus pith, clumpy minced garlic, and gummy box-grated Parmesan.",
+      "headline": "Instant Restaurant-Level Flavor From Citrus, Garlic, and Hard Cheese",
+      "summary": "A photo-etched surgical-grade stainless blade that shaves feathery clouds of Parmesan, aromatic lemon zest, fresh ginger, nutmeg, and dark chocolate.",
+      "why_it_works": "Stamped metal graters mash and tear ingredients. Microplane's razor-sharp etched edges slice cleanly—releasing bright essential oils and turning hard cheeses into snow-light garnishes.",
+      "pros": [
+        "Floats bright lemon and lime zest cleanly off fruit without bitter white pith",
+        "Turns hard Parmesan or pecorino into airy clouds that melt immediately on pasta",
+        "Doubles as a fast garlic and ginger paste maker with zero knife mincing"
+      ],
+      "cons": [
+        "Too fine for thick shredded cheddar used in nachos or mac and cheese",
+        "Always slide the plastic cover back on before tossing it into a utensil drawer"
+      ],
+      "best_for": "Home cooks who love bright pastas, tacos, roasted veggies, homemade dressings, and cocktails.",
+      "skip_if": "You only ever need wide ribbons of soft sandwich cheese.",
+      "alternative_slug": "oxo-swivel-peeler",
+      "finder_tags": ["cooking", "tiny-kitchen", "precision", "gift", "daily-ritual"],
+      "palette": {
+        "accent": "#8F5A2B",
+        "surface": "#F4EDE4"
+      },
+      "secondary_offers": []
+    },
+    {
+      "slug": "bodum-brazil-french-press",
+      "name": "Bodum Brazil 8-Cup French Press (34 oz)",
+      "brand": "Bodum",
+      "asin": "B00430C92U",
+      "search_query": "Bodum Brazil French Press 34 oz black",
+      "category": "coffee",
+      "price_tier": "Under $25 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "french-press",
+      "impulse_signals": {
+        "problem_urgency": 8,
+        "visual_demo_score": 8,
+        "giftability": 8,
+        "repeat_or_halo_score": 9,
+        "compactness": 8
+      },
+      "problem_solved": "Paper filter waste, thin watery coffee, and single-cup brewers that cannot serve two people.",
+      "headline": "Rich Full-Bodied Coffee for Two (or One Big Morning) With Zero Filters",
+      "summary": "A classic borosilicate glass carafe and stainless mesh plunger that extracts rich natural coffee oils for bold hot brews, loose-leaf tea, or overnight cold brew.",
+      "why_it_works": "Immersion brewing gives complete flavor extraction with zero electricity and zero disposable pods. The stainless plunger keeps coffee rich and doubles effortlessly as a cold-brew pitcher.",
+      "pros": [
+        "Zero paper filters or pods to reorder—just coarse coffee grounds and hot water",
+        "Generous 34-ounce capacity brews multiple mugs or overnight fridge cold brew",
+        "Simple three-piece disassembly rinses fast and handles dishwasher top racks"
+      ],
+      "cons": [
+        "Leaves slight fine sediment at the bottom of the cup if grounds are too fine",
+        "Glass carafe stays breakable if knocked over against stone countertops"
+      ],
+      "best_for": "Bold-coffee drinkers, tea lovers, couples, and anyone cutting back on disposable pods.",
+      "skip_if": "You dislike any sediment in your mug or want an insulated steel travel carafe.",
+      "alternative_slug": "zulay-milk-frother",
+      "finder_tags": ["coffee", "family", "daily-ritual", "beginner", "gift"],
+      "palette": {
+        "accent": "#6E4735",
+        "surface": "#F2EAE5"
+      },
+      "secondary_offers": [
+        {
+          "network": "impact",
+          "label": "Compare Brand Direct",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "slug": "dash-rapid-egg-cooker",
+      "name": "Dash Rapid Egg Cooker (6-Egg Capacity)",
+      "brand": "Dash",
+      "asin": "B0168CNYRE",
+      "search_query": "Dash Rapid Egg Cooker 6 egg",
+      "category": "meal-prep",
+      "price_tier": "Under $25 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "egg-cooker",
+      "impulse_signals": {
+        "problem_urgency": 8,
+        "visual_demo_score": 9,
+        "giftability": 9,
+        "repeat_or_halo_score": 9,
+        "compactness": 8
+      },
+      "problem_solved": "Waiting for pots to boil, guessing soft vs. hard yolks, and fighting stubborn eggshells every morning.",
+      "headline": "Easy-Peel Soft, Medium, or Hard Eggs Without Watching a Pot",
+      "summary": "A palm-sized countertop steamer that nails up to six soft, medium, or hard-boiled eggs—plus poached eggs or mini omelets—with automatic shutoff chime.",
+      "why_it_works": "Steam cooks eggs far more evenly than rolling water, loosening the membrane for clean peeling and turning protein-rich weekday breakfasts into a true dump-and-walk-away habit.",
+      "pros": [
+        "Set-and-forget steam cycle frees you up to shower or brew coffee while breakfast cooks",
+        "Consistently easier-to-peel shells than traditional stovetop boiling",
+        "Includes poaching and mini-omelet trays tucked neatly inside the base"
+      ],
+      "cons": [
+        "Built-in alert buzzer is noticeably cheerful and loud in quiet early mornings",
+        "Heating plate builds harmless mineral spots over time that need an occasional vinegar wipe"
+      ],
+      "best_for": "High-protein breakfast routines, fitness meal preppers, busy parents, and ramen fans.",
+      "skip_if": "You only cook scrambled eggs or prefer making an entire dozen in one batch.",
+      "alternative_slug": "etekcity-food-scale",
+      "finder_tags": ["meal-prep", "space-savers", "quick-habit", "weeknight", "beginner", "gift"],
+      "palette": {
+        "accent": "#C27D2B",
+        "surface": "#F8F0E3"
+      },
+      "secondary_offers": []
+    },
+    {
+      "slug": "lodge-silicone-handle-holder",
+      "name": "Lodge Silicone Hot Handle Holder",
+      "brand": "Lodge",
+      "asin": "B004QM8W5S",
+      "search_query": "Lodge Silicone Hot Handle Holder red",
+      "category": "cooking",
+      "price_tier": "Under $15 Tier",
+      "amazon_commission_pct": 4.5,
+      "icon": "handle",
+      "impulse_signals": {
+        "problem_urgency": 9,
+        "visual_demo_score": 7,
+        "giftability": 8,
+        "repeat_or_halo_score": 8,
+        "compactness": 10
+      },
+      "problem_solved": "Scorched palms from forgetfully grabbing screaming-hot cast-iron handles with a thin damp towel.",
+      "headline": "The Tiny Silicone Sleeve Every Cast-Iron Skillet Needs",
+      "summary": "A snug, heat-resistant silicone grip that slides straight over traditional cast-iron skillet handles so moving heavy pans feels steady and safe.",
+      "why_it_works": "Bulky oven mitts slip around heavy cast iron, and folded dish towels fail instantly when damp. This textured sleeve hugs the handle securely without absorbing grease or odors.",
+      "pros": [
+        "Textured interior ribs grip heavy cast-iron handles securely with zero slip",
+        "Tosses straight into the dishwasher after messy bacon or sear nights",
+        "Virtually indestructible and hangs neatly on any hook beside the stove"
+      ],
+      "cons": [
+        "Designed strictly for stovetop shifting—remove it before placing the skillet inside a hot oven",
+        "Sized for classic Lodge keyhole handles and can fit loosely on slim stainless handles"
+      ],
+      "best_for": "Cast-iron skillet owners, weeknight searing fans, and thoughtful add-on gifts for new cooks.",
+      "skip_if": "You cook exclusively with cool-touch riveted nonstick aluminum pans.",
+      "alternative_slug": "thermopro-tp03-thermometer",
+      "finder_tags": ["cooking", "tiny-kitchen", "quick-habit", "gift", "daily-ritual"],
+      "palette": {
+        "accent": "#9E3528",
+        "surface": "#F6E9E6"
+      },
+      "secondary_offers": []
+    }
+  ]
+}

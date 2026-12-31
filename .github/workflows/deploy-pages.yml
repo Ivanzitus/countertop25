@@ -1,0 +1,64 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      AMAZON_US_TAG: ${{ vars.AMAZON_US_TAG || 'YOURTAG-20' }}
+      TEMU_AFFILIATE_BASE: ${{ vars.TEMU_AFFILIATE_BASE || '' }}
+      IMPACT_PARTNER_BASE: ${{ vars.IMPACT_PARTNER_BASE || '' }}
+      ANALYTICS_BEACON_URL: ${{ vars.ANALYTICS_BEACON_URL || '' }}
+      SITE_URL: "https://ivanzitus.github.io/countertop25"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ensure AI content is fresh
+        run: python3 scripts/ai_pipeline.py --no-overwrite-fresh --deterministic
+
+      - name: Build static site for GitHub Pages
+        run: python3 scripts/build_site.py --base-path "/countertop25" --site-url "https://ivanzitus.github.io/countertop25"
+
+      - name: Run compliance and link integrity tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Rebuild for GitHub Pages subpath
+        run: python3 scripts/build_site.py --base-path "/countertop25" --site-url "https://ivanzitus.github.io/countertop25"
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
